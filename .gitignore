@@ -1,0 +1,17 @@
+# Claude Ads run outputs and client profiles: this repository is public,
+# so account data, exports and audit runs must never be committed.
+.claude-ads/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
