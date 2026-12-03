@@ -1,0 +1,45 @@
+{
+  "skills": {
+    "cawcut-ad-video": {
+      "commit": "23b65b29c2132bc6a47ed45dc826afedf0d94d88",
+      "computedHash": "23f4a867e1ca1cc356f4dafb80f8e515859a2b32bd7db8067bf6f025511cdd33",
+      "installMode": "copy",
+      "skillPath": "skills/cawcut-ad-video/SKILL.md",
+      "source": "cawcut/skill",
+      "sourceType": "github"
+    },
+    "cawcut-app-run": {
+      "commit": "23b65b29c2132bc6a47ed45dc826afedf0d94d88",
+      "computedHash": "65d4bfd4fdfde012bd09c01e051119538b55fe04bdf285d794a5d7c6563a6dde",
+      "installMode": "copy",
+      "skillPath": "skills/cawcut-app-run/SKILL.md",
+      "source": "cawcut/skill",
+      "sourceType": "github"
+    },
+    "cawcut-generate": {
+      "commit": "23b65b29c2132bc6a47ed45dc826afedf0d94d88",
+      "computedHash": "3221cf37da5eddc786cd092c8a5da3eeba5fb9e051dc08080ea075cfccfe74ab",
+      "installMode": "copy",
+      "skillPath": "skills/cawcut-generate/SKILL.md",
+      "source": "cawcut/skill",
+      "sourceType": "github"
+    },
+    "cawcut-vn": {
+      "commit": "23b65b29c2132bc6a47ed45dc826afedf0d94d88",
+      "computedHash": "57a28082b168c5bcca31685147aa939771e3c2d3b3221c877deb24ae1c22097c",
+      "installMode": "copy",
+      "skillPath": "skills/cawcut-vn/SKILL.md",
+      "source": "cawcut/skill",
+      "sourceType": "github"
+    },
+    "cawcut-workflow": {
+      "commit": "23b65b29c2132bc6a47ed45dc826afedf0d94d88",
+      "computedHash": "7b70a5fbad5c7e93d38566971ca4fecbe3788d483dfa665ab5c9b960dabd471a",
+      "installMode": "copy",
+      "skillPath": "skills/cawcut-workflow/SKILL.md",
+      "source": "cawcut/skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
