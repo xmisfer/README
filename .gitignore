@@ -15,3 +15,10 @@ token.json
 __pycache__/
 *.pyc
 .venv/
+
+# Unlimited-SVG local runs (inputs and outputs may be client images)
+.venv-svg-*/
+output.svg
+output.txt
+output-vllm.svg
+output-vllm.txt
