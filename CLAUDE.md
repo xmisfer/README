@@ -10,6 +10,10 @@ The Claude Ads skill pack (v2.1.0, MIT, by AgriciDaniel) is installed in this re
 - The complete upstream source, including tests, installers and the optional cockpit mod, is kept unmodified in `vendor/claude-ads/`. Refresh the installed copies from there when upgrading.
 - The Python helpers under `.claude/skills/ads/scripts/` need the packages in `.claude/skills/ads/requirements.txt`; they are not preinstalled in a fresh session.
 
+## Video skills
+
+- `minimax-h3-video-reverse` (MIT, by gnipbao, upstream commit 2fd1cc1) is installed in `.claude/skills/minimax-h3-video-reverse/`. It watches a reference video, restates it for the owner to confirm, then writes MiniMax H3 prompts. It does not generate video and needs no API key; generation happens on a paid platform (for example vidIQ) only after the owner approves the price. Its scripts need `ffmpeg`/`ffprobe`.
+
 ## Standing rules from the owner
 
 - Tell the owner before doing anything on an ad account or store, and never launch, activate, pause, edit, delete or spend without an explicit go-ahead for that exact action. Build campaigns paused and present them for review first.
