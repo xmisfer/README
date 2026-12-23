@@ -1,0 +1,22 @@
+category,item,qty,notes
+tops,casual t-shirt,,
+tops,button shirt / blouse,,
+tops,technical / athletic top,,
+bottoms,jeans,,
+bottoms,chinos / trousers,,
+bottoms,activity-specific bottoms,,
+layers,sweater / fleece,,
+layers,packable rain shell,,
+shoes,walking / all-purpose pair,,activity it serves
+shoes,activity-specific pair,,activity it serves
+shoes,dress pair,,optional -- see weight check
+underwear_and_socks,underwear,,
+underwear_and_socks,socks,,
+activity_specific,swimwear,,
+activity_specific,workout kit,,
+activity_specific,formal outfit,,
+toiletries,TSA-sized toiletries bag,,
+documents_and_electronics,passport / ID,,
+documents_and_electronics,boarding passes,,
+documents_and_electronics,chargers,,
+documents_and_electronics,adapter,,
