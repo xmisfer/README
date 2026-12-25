@@ -1,7 +1,19 @@
 {
+  "env": {
+    "HYPERFRAMES_NO_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "BROWSER_CONSENT": "false",
+    "FROM_BROWSER": "off",
+    "LAST30DAYS_AUTO_CAPTURE": "0",
+    "LAST30DAYS_NO_STAR_PROMPT": "1",
+    "LAST30DAYS_ENGINE": "python"
+  },
   "enabledPlugins": {
     "bitwize-music@bitwize-music": true,
-    "music-skill@music-skill": true
+    "music-skill@music-skill": true,
+    "explainer-video@reviewed": true,
+    "last30days@last30days-skill": true,
+    "hyperframes@hyperframes": true
   },
   "extraKnownMarketplaces": {
     "bitwize-music": {
@@ -16,6 +28,26 @@
         "source": "github",
         "repo": "owoevan-dev/music-skill",
         "ref": "v0.18.0"
+      }
+    },
+    "reviewed": {
+      "source": {
+        "source": "directory",
+        "path": "./.claude/marketplace"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill",
+        "ref": "v5.1.2"
+      }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes",
+        "ref": "v0.10.72"
       }
     }
   }

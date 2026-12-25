@@ -1,0 +1,15 @@
+{
+  "name": "reviewed",
+  "owner": { "name": "xmisfer" },
+  "plugins": [
+    {
+      "name": "explainer-video",
+      "description": "Explainer videos drawn in code. The upstream has no release tags, so this pins the reviewed commit.",
+      "source": {
+        "source": "github",
+        "repo": "doorlessai/explainer-video",
+        "sha": "54f8e68ff3c52dd3625be3bac966ed9ecfcc5336"
+      }
+    }
+  ]
+}

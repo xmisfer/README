@@ -19,6 +19,14 @@ Two plugins are enabled for this project in `.claude/settings.json`, each pinned
 
 These Python packages and tools are not preinstalled in a fresh session.
 
+## Video and research plugins
+
+Also enabled in `.claude/settings.json`, pinned to the reviewed versions:
+
+- `explainer-video` (commit 54f8e68, pinned through `.claude/marketplace/` because upstream has no tags): explainer videos drawn in code. Run `npm install --ignore-scripts` in its installed folder before the first render.
+- `hyperframes` (v0.10.72): HTML rendered to video. Usage notes are off; never send `events`, `feedback` or `publish`, which can carry the owner's request text to a public channel.
+- `last30days` (v5.1.2): recent-topic research. Browser cookies, automatic brief saving, the star prompt and the downloaded native binary are off through `env`; keep them off unless the owner asks.
+
 ## Standing rules from the owner
 
 - Tell the owner before doing anything on an ad account or store, and never launch, activate, pause, edit, delete or spend without an explicit go-ahead for that exact action. Build campaigns paused and present them for review first.
