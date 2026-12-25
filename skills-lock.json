@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "vox-director": {
+      "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "computedHash": "5fa03a2b8837d753dcbdba0ea707369d2de107ac1f53a894c53fa3c7b8fbbbea",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Alisa0808/vox-director",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

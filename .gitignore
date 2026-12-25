@@ -15,3 +15,6 @@ token.json
 __pycache__/
 *.pyc
 .venv/
+
+# Generated video projects (vox-director): can hold client media
+out/
