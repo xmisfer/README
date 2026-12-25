@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "bitwize-music@bitwize-music": true,
+    "music-skill@music-skill": true
+  },
+  "extraKnownMarketplaces": {
+    "bitwize-music": {
+      "source": {
+        "source": "github",
+        "repo": "bitwize-music-studio/claude-ai-music-skills",
+        "ref": "v0.108.0"
+      }
+    },
+    "music-skill": {
+      "source": {
+        "source": "github",
+        "repo": "owoevan-dev/music-skill",
+        "ref": "v0.18.0"
+      }
+    }
+  }
+}
