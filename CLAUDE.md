@@ -18,6 +18,14 @@ The Brand Building Skills pack (v1.2.0, MIT, by Arnab Bag) is installed in this 
 - Some of these skills say to infer missing client facts. The accuracy rule below wins: write `unknown` instead. Treat their benchmarks as unsourced.
 - For STRiX garments and store work, the `strix-design` skill comes first.
 
+## Film work (Lemo-Opuscar)
+
+`/lemo-opuscar` (`.claude/skills/lemo-opuscar/`, by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar, unmodified) makes short films from code in 99 styles. Code is MIT, docs are CC BY-NC 4.0; see `LICENSE` beside it.
+
+- The style library is not in this repository: `scripts/setup.sh` clones it to `~/lemo-opuscar`, so a fresh cloud session downloads it again. `setup.sh deps` installs the packages.
+- The final mux needs ffmpeg 7+; the cloud container has 6.1. Workaround that was tested: download the `imageio-ffmpeg` wheel from PyPI, and put its bundled binary first on `PATH` as `ffmpeg` (`ffprobe` can stay the system one).
+- Films and their project folders are not committed here: this repository is public.
+
 ## Standing rules from the owner
 
 - Tell the owner before doing anything on an ad account or store, and never launch, activate, pause, edit, delete or spend without an explicit go-ahead for that exact action. Build campaigns paused and present them for review first.
