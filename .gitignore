@@ -2,6 +2,10 @@
 # so account data, exports and audit runs must never be committed.
 .claude-ads/
 
+# Brand facts saved by the brand-context skill: private, never committed.
+.agents/brand-context.md
+.claude/brand-context.md
+
 # Secrets and local environment
 .env
 .env.*

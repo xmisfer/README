@@ -10,6 +10,14 @@ The Claude Ads skill pack (v2.1.0, MIT, by AgriciDaniel) is installed in this re
 - The complete upstream source, including tests, installers and the optional cockpit mod, is kept unmodified in `vendor/claude-ads/`. Refresh the installed copies from there when upgrading.
 - The Python helpers under `.claude/skills/ads/scripts/` need the packages in `.claude/skills/ads/requirements.txt`; they are not preinstalled in a fresh session.
 
+## Brand work (Brand Building Skills)
+
+The Brand Building Skills pack (v1.2.0, MIT, by Arnab Bag) is installed in this repository: 29 text-only skills in `.claude/skills/` (`brand-*`, `competitor-branding`, `target-audience`, `d2c-marketing`, `whatsapp-marketing`, ...). Its licence, README and version notes are in `vendor/brand-building-skills/`.
+
+- For paid ads use the Claude Ads pack above, not this pack's `meta-ads` and `google-ads`: their guidance is dated 2024.
+- Some of these skills say to infer missing client facts. The accuracy rule below wins: write `unknown` instead. Treat their benchmarks as unsourced.
+- For STRiX garments and store work, the `strix-design` skill comes first.
+
 ## Standing rules from the owner
 
 - Tell the owner before doing anything on an ad account or store, and never launch, activate, pause, edit, delete or spend without an explicit go-ahead for that exact action. Build campaigns paused and present them for review first.
